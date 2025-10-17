@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcamera_lib.a CMakeFiles/camera_lib.dir/src/Camera.cpp.o CMakeFiles/camera_lib.dir/src/PnPSolver.cpp.o
+/usr/bin/ranlib libcamera_lib.a

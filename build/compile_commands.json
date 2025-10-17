@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/mikasa/视觉项目/Camera_pnp/build/lib",
+  "command": "/usr/bin/g++  -I/home/mikasa/视觉项目/Camera_pnp/lib/include -I/opt/MVS/include -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/camera_lib.dir/src/Camera.cpp.o -c /home/mikasa/视觉项目/Camera_pnp/lib/src/Camera.cpp",
+  "file": "/home/mikasa/视觉项目/Camera_pnp/lib/src/Camera.cpp",
+  "output": "lib/CMakeFiles/camera_lib.dir/src/Camera.cpp.o"
+},
+{
+  "directory": "/home/mikasa/视觉项目/Camera_pnp/build/lib",
+  "command": "/usr/bin/g++  -I/home/mikasa/视觉项目/Camera_pnp/lib/include -I/opt/MVS/include -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/camera_lib.dir/src/PnPSolver.cpp.o -c /home/mikasa/视觉项目/Camera_pnp/lib/src/PnPSolver.cpp",
+  "file": "/home/mikasa/视觉项目/Camera_pnp/lib/src/PnPSolver.cpp",
+  "output": "lib/CMakeFiles/camera_lib.dir/src/PnPSolver.cpp.o"
+},
+{
+  "directory": "/home/mikasa/视觉项目/Camera_pnp/build/app",
+  "command": "/usr/bin/g++ -DIE_THREAD=IE_THREAD_TBB -DOV_THREAD=OV_THREAD_TBB -DTBB_PREVIEW_WAITING_FOR_WORKERS=1 -I/opt/MVS/include -I/home/mikasa/视觉项目/Camera_pnp/vino_task/src/YoloVino/include -I/home/mikasa/视觉项目/Camera_pnp/lib/include -isystem /usr/include/opencv4 -isystem /usr/include/ie -g -std=gnu++17 -Wno-error=deprecated-declarations -o CMakeFiles/app.dir/main/main.cpp.o -c /home/mikasa/视觉项目/Camera_pnp/app/main/main.cpp",
+  "file": "/home/mikasa/视觉项目/Camera_pnp/app/main/main.cpp",
+  "output": "app/CMakeFiles/app.dir/main/main.cpp.o"
+},
+{
+  "directory": "/home/mikasa/视觉项目/Camera_pnp/build/vino_task/src/YoloVino",
+  "command": "/usr/bin/g++ -DIE_THREAD=IE_THREAD_TBB -DOV_THREAD=OV_THREAD_TBB -DTBB_PREVIEW_WAITING_FOR_WORKERS=1 -DYoloVino_LIB_EXPORTS -I/home/mikasa/视觉项目/Camera_pnp/vino_task/src/YoloVino/include -isystem /usr/include/opencv4 -isystem /usr/include/ie -g -std=gnu++17 -fPIC -Wno-error=deprecated-declarations -o CMakeFiles/YoloVino_LIB.dir/src/yolo_vino.cpp.o -c /home/mikasa/视觉项目/Camera_pnp/vino_task/src/YoloVino/src/yolo_vino.cpp",
+  "file": "/home/mikasa/视觉项目/Camera_pnp/vino_task/src/YoloVino/src/yolo_vino.cpp",
+  "output": "vino_task/src/YoloVino/CMakeFiles/YoloVino_LIB.dir/src/yolo_vino.cpp.o"
+}
+]
